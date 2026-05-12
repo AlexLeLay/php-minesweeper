@@ -1,4 +1,4 @@
-\# PHP Minesweeper
+# PHP Minesweeper
 
 
 
@@ -8,21 +8,21 @@ A terminal-based Minesweeper game written in PHP.
 
 
 
-\## Features
+## Features
 
 
 
-\- Classic Minesweeper gameplay
+- Classic Minesweeper gameplay
 
-\- Runs entirely in the terminal
+- Runs entirely in the terminal
 
-\- Written in pure PHP
-
-
+- Written in pure PHP
 
 
 
-\## Compatibility
+
+
+## Compatibility
 
 
 
@@ -36,11 +36,11 @@ Linux/macOS may work but has not been tested.
 
 
 
-\## Requirements
+## Requirements
 
 
 
-\- PHP 8.1 or newer
+- PHP 8.1 or newer
 
 
 
@@ -58,7 +58,7 @@ php -v
 
 
 
-\## Installation
+## Installation
 
 
 
@@ -76,7 +76,7 @@ cd php-minesweeper
 
 
 
-\## Usage
+## Usage
 
 
 
@@ -86,13 +86,13 @@ Run the game:
 
 ```console
 
-php main.php
+php ./main.php
 
 ```
 
 
 
-\## Difficulty Selection
+## Difficulty Selection
 
 
 
@@ -100,53 +100,53 @@ The game automatically checks terminal size before starting:
 
 
 
-!\[Terminal difficulty check](images/difficulty-preview.png)
+![Terminal difficulty check](images/difficulty-preview.png)
 
 
 
 
 
-\## Controls
+## Controls
 
 
 
 Example:
 
-\- `3 4` → reveal row 3, column 4
+- `3 4` → reveal row 3, column 4
 
-\- `f 3 4` → place/remove a flag
-
-
-
-\## Gameplay preview
+- `f 3 4` → place/remove a flag
 
 
 
-!\[Gameplay preview](images/gameplay-preview.png)
+## Gameplay preview
 
 
 
-
-
-\## TODO
-
-
-
-\- Help the user resizing the terminal
-
-\- Add timer
-
-\- Scoring system
-
-\- Custom levels
-
-\- Save the game to resume later
+![Gameplay preview](images/gameplay-preview.png)
 
 
 
 
 
-\## License
+## TODO
+
+
+
+- Help the user resizing the terminal
+
+- Add timer
+
+- Scoring system
+
+- Custom levels
+
+- Save the game to resume later
+
+
+
+
+
+## License
 
 
 
